@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wdth,wght@125,300..700&display=swap');
+
+body, html {
+    margin: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: "Fredoka", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 8rem;
+    overflow-wrap: anywhere;
+}
+
+hr {
+    height: 2px;
+    border-radius: 99rem;
+    width: 18rem;
+    border: none;
+    background-color: rgba(255, 255, 255, 1);
+    margin: 16px 0;
+    opacity: 25%;
+}
+
+a {
+    color: aqua;
+}
+
+code {
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 2px;
+    border-radius: 8px;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        text-align: center;
+    }
+
+    span {
+        margin: 4px 0;
+    }
+
+    hr {
+        width: 75vw;
+    }
+}
